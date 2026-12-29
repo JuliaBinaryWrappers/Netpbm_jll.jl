@@ -1,144 +1,144 @@
 [[Netpbm]]
 arch = "aarch64"
-git-tree-sha1 = "5240a20fdc641a4b523018d0147353f7d0355a66"
+git-tree-sha1 = "3ee14559e74df59c980e47d313bd99eb0e609be8"
 os = "macos"
 
     [[Netpbm.download]]
-    sha256 = "6610d5f5f78d54e0eef829116ed3601870ce1fe50f0f3400599ebab683c191fd"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.aarch64-apple-darwin.tar.gz"
+    sha256 = "51d9d2ec36bfb5d841520b29cf5a2a16795ed3bfbaa0c22dbcbdb78bac98aa06"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.aarch64-apple-darwin.tar.gz"
 [[Netpbm]]
 arch = "aarch64"
-git-tree-sha1 = "b9d6335d8447298207dc140c0645131532d4f1a7"
+git-tree-sha1 = "76204be278c46178b15634262c96a758962f3635"
 libc = "glibc"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "301cf35247d5fa8a16309d6683e8ffe5de1322348b5e4599a344a9fd58e965ab"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.aarch64-linux-gnu.tar.gz"
+    sha256 = "085628ea0a1737c2f7bc0a531f809ce57714ccdbfca64b91dd1ef63c49895772"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.aarch64-linux-gnu.tar.gz"
 [[Netpbm]]
 arch = "aarch64"
-git-tree-sha1 = "858250c848e936cd8b9648e254505b78432e4a7a"
+git-tree-sha1 = "24a38bfa71069de4713e0154704ebca7ac6749c9"
 libc = "musl"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "7c91a31e0863ce9a3f56f149b21a7f1f11f727ea12d9217663458a3a72b58fa4"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.aarch64-linux-musl.tar.gz"
+    sha256 = "63b2ef9ceda128ec51ab1f8a830070505b75f43ee7539c169b1339458353eb11"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.aarch64-linux-musl.tar.gz"
 [[Netpbm]]
 arch = "aarch64"
-git-tree-sha1 = "e8d94311e68e52d2f6320dccdde15cb189a60c93"
+git-tree-sha1 = "a6e975701b789e8da7ca83965558716731b0b34f"
 os = "freebsd"
 
     [[Netpbm.download]]
-    sha256 = "c7991ad1d1405e64eb1616407773354537b6a00d76b7c66da02687cfcfc316c1"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "082232d43114a56061cd2c8c4eef73966d2eac33125131e895e708a1cef03876"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.aarch64-unknown-freebsd.tar.gz"
 [[Netpbm]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "04fe01eb07ea09cb693904f8015e152aede161ae"
+git-tree-sha1 = "06d5ef0b77f323ed8c4fec94f7de647d3055bb1f"
 libc = "glibc"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "b4e8cc3ecccfc98bc577ee125d77be0a80a87508ba6c8696763641203f47e170"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "e12493972ec4ed42df9169b7c14f666ba5f493a5acee5d6ceb161027d7eaf12b"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.armv6l-linux-gnueabihf.tar.gz"
 [[Netpbm]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "8863d823e175424b69e1ab21e83cd880e3ccd63d"
+git-tree-sha1 = "d86413dc6bdaec5904b964fc8ff6848209d9ca69"
 libc = "musl"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "0ae088474ed7ba8915f33dca602d45f791fa2accd466a1bd1a817c7748f75f1f"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "7792f7269382bd4360c7fd2e8910545bbddb2624660ea17ec6b03ba71a0d4e71"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.armv6l-linux-musleabihf.tar.gz"
 [[Netpbm]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "97b9ede77ecd0db6ef782cf689d7aa6f27261b9d"
+git-tree-sha1 = "a578e25290f733fb0e80c581b448a262095c5c95"
 libc = "glibc"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "0008902ac1de27a14b063301a3928cd16543a0a5dc0e43626ce6dc59f08308f9"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "e6b38bb705bcf97949a810b80423e4024ebf79e876fccb9442f58c9258dd7765"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.armv7l-linux-gnueabihf.tar.gz"
 [[Netpbm]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "3d4d81cfa28b83f36dfa3f0b9a1881233f1ee113"
+git-tree-sha1 = "65dac2d238a9bc17d222e0dfb13bdffe36bd756c"
 libc = "musl"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "49a433c58055e46bdc55534fdc8103799b752c90a2d0d33b65ac542a8a3b78f6"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "ae1004df29d15539b11b7a825027ff4712a0dc1be543b0f472a11ef84b98b665"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.armv7l-linux-musleabihf.tar.gz"
 [[Netpbm]]
 arch = "i686"
-git-tree-sha1 = "bb00320a4b0e887f016cbd502b40bb703d17a86c"
+git-tree-sha1 = "bf9c7e1c5670f45e12d8ed4f69f06e7843916625"
 libc = "glibc"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "794d3bef54ef7732923974fc5dcf018188d9258b16f1097613b02f9e0278fe5d"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.i686-linux-gnu.tar.gz"
+    sha256 = "611bee07fcb2922711144e89862bd51c72c8a3cd70a8b979d8970c31c9a1dda0"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.i686-linux-gnu.tar.gz"
 [[Netpbm]]
 arch = "i686"
-git-tree-sha1 = "019c0b11802888406f9300241c0eed12fc64a490"
+git-tree-sha1 = "360ced7c35389af3bee1a2e16c34b3083fc8cab7"
 libc = "musl"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "7af2af14f53dc0b3f4533050fe45b114b13be540b2b3957b3ce0d1e780bf5275"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.i686-linux-musl.tar.gz"
+    sha256 = "693ed020996fa49d560315ec4d04e619cec715c58e7a933ef98185e28096c96b"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.i686-linux-musl.tar.gz"
 [[Netpbm]]
 arch = "powerpc64le"
-git-tree-sha1 = "a3d3edef9337c8ea8cc635930ec4c6affde14d04"
+git-tree-sha1 = "37ede68e1a3f7819c5337d644f4ebdaf72051a7e"
 libc = "glibc"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "fac7f11fc70b6793a205596b50ec9ddfea8fa1929d3e9d4cac3a28e952293fb8"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "ff8c171f1772e8032ec09a4028b0cf3fb38121996e7bdbf6132e85fd9ce18561"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.powerpc64le-linux-gnu.tar.gz"
 [[Netpbm]]
 arch = "riscv64"
-git-tree-sha1 = "58f52b11f0db7d867314c5fe8d60e5c92abf492f"
+git-tree-sha1 = "3ab1d30108312e88e8c0dbc55dcbccb8cd2edaca"
 libc = "glibc"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "5b535024386c844a7181e2e2ce64d43ed178d3dddf3764bb170e0ef9b8af1db7"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.riscv64-linux-gnu.tar.gz"
+    sha256 = "a06dca4ed785eeee7ebd79aaff786d990a2b7522718d4b9adfc8ede9479f93a1"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.riscv64-linux-gnu.tar.gz"
 [[Netpbm]]
 arch = "x86_64"
-git-tree-sha1 = "06ce2eb7141f0c57793993357e6984c772a0bd04"
+git-tree-sha1 = "972b80273b73013b6efc3ddbe4878ef94594e916"
 os = "macos"
 
     [[Netpbm.download]]
-    sha256 = "a8653663dd7910c651cb14be9a3e743f290b1ded49fc588b723024285a2c5122"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.x86_64-apple-darwin.tar.gz"
+    sha256 = "77d602cb2f6030cfb41e59d7094b7223a684ae47f246aae02916275976b93f92"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.x86_64-apple-darwin.tar.gz"
 [[Netpbm]]
 arch = "x86_64"
-git-tree-sha1 = "7d2afcfa3675d9e4ff84d983f4f53ab054cdb0a7"
+git-tree-sha1 = "220c1ebf42818ed3e2c4c0c8100dc7af49a6109e"
 libc = "glibc"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "949c942a31ff1f5505132c744290bc6e0cb9df679a7c2bca5df529a3aa463369"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.x86_64-linux-gnu.tar.gz"
+    sha256 = "83625cebe1af350ee9bdf5bfe63cf25a6e61b06753ac658f207fc3958aee8362"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.x86_64-linux-gnu.tar.gz"
 [[Netpbm]]
 arch = "x86_64"
-git-tree-sha1 = "fd62ec6512a82459478bfcd923a6d5ae70cfd384"
+git-tree-sha1 = "7674f94661c9505fac7fd7e48ccd82aa0441e3a9"
 libc = "musl"
 os = "linux"
 
     [[Netpbm.download]]
-    sha256 = "276be0d1201b4e222e9cd7d4b046b8b7636192e2f232352ce525b32f662827bf"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.x86_64-linux-musl.tar.gz"
+    sha256 = "36dce0ed2da72ddcca856c5f7215a54802a87cb198f473061516cb2fdf252027"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.x86_64-linux-musl.tar.gz"
 [[Netpbm]]
 arch = "x86_64"
-git-tree-sha1 = "f29824a76a73ce96a36f02f22da29570a1da63b8"
+git-tree-sha1 = "dcde65e5f05ec980f991de8f45df30fa337db2a0"
 os = "freebsd"
 
     [[Netpbm.download]]
-    sha256 = "fe636e964e1790244471214840d43056c434573805634e375920718f6c359ec1"
-    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.51+0/Netpbm.v10.86.51.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "98af96ba4359aa950a0f3f28fdddd15f009daba09f2a514fb4b9170976e4370a"
+    url = "https://github.com/JuliaBinaryWrappers/Netpbm_jll.jl/releases/download/Netpbm-v10.86.52+0/Netpbm.v10.86.52.x86_64-unknown-freebsd.tar.gz"

@@ -9,7 +9,6 @@ using Zlib_jll
 using libpng_jll
 using Ghostscript_jll
 JLLWrappers.@generate_wrapper_header("Netpbm")
-JLLWrappers.@declare_library_product(libnetpbm, "@rpath/libnetpbm.11.dylib")
 JLLWrappers.@declare_executable_product(a411toppm)
 JLLWrappers.@declare_executable_product(anytopnm)
 JLLWrappers.@declare_executable_product(asciitopgm)
@@ -378,14 +377,9 @@ JLLWrappers.@declare_executable_product(yuvsplittoppm)
 JLLWrappers.@declare_executable_product(yuvtoppm)
 JLLWrappers.@declare_executable_product(yuy2topam)
 JLLWrappers.@declare_executable_product(zeisstopnm)
+JLLWrappers.@declare_library_product(libnetpbm, "@rpath/libnetpbm.11.dylib")
 function __init__()
     JLLWrappers.@generate_init_header(JpegTurbo_jll, Libtiff_jll, XML2_jll, Xorg_libX11_jll, Zlib_jll, libpng_jll, Ghostscript_jll)
-    JLLWrappers.@init_library_product(
-        libnetpbm,
-        "lib/libnetpbm.11.86.dylib",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
     JLLWrappers.@init_executable_product(
         a411toppm,
         "bin/411toppm",
@@ -2224,6 +2218,12 @@ function __init__()
     JLLWrappers.@init_executable_product(
         zeisstopnm,
         "bin/zeisstopnm",
+    )
+
+    JLLWrappers.@init_library_product(
+        libnetpbm,
+        "lib/libnetpbm.11.86.dylib",
+        RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@generate_init_footer()
